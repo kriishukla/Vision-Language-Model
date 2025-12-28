@@ -1,4 +1,4 @@
-# Homework 3: Vision-Language Models & Advanced Techniques
+# Vision-Language Models & Advanced Techniques
 
 Advanced computer vision coursework exploring CLIP (Contrastive Language-Image Pre-training) and other cutting-edge vision-language techniques.
 
